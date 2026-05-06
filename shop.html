@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Brooklyn Roots Plant Co.</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-leaf">🌿</span> Brooklyn Roots
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html" class="active">Shop</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-icon" id="cartLink">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- SHOP HERO -->
+  <div class="page-hero">
+    <div class="container">
+      <h1>Our Plants</h1>
+      <p>Every plant, hand-selected. Find your perfect match.</p>
+    </div>
+  </div>
+
+  <!-- SHOP LAYOUT -->
+  <section class="shop-section">
+    <div class="container shop-layout">
+
+      <!-- SIDEBAR FILTERS -->
+      <aside class="shop-sidebar">
+        <div class="sidebar-section">
+          <h3>Category</h3>
+          <label class="filter-option">
+            <input type="radio" name="category" value="all" checked /> All Plants
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="category" value="indoor" /> Indoor
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="category" value="outdoor" /> Outdoor
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="category" value="succulents" /> Succulents &amp; Cacti
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="category" value="tropical" /> Tropical
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="category" value="herbs" /> Herbs &amp; Edibles
+          </label>
+        </div>
+
+        <div class="sidebar-section">
+          <h3>Price Range</h3>
+          <label class="filter-option">
+            <input type="radio" name="price" value="all" checked /> All Prices
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="price" value="under20" /> Under $20
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="price" value="20to50" /> $20 – $50
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="price" value="over50" /> Over $50
+          </label>
+        </div>
+
+        <div class="sidebar-section">
+          <h3>Light Needs</h3>
+          <label class="filter-option">
+            <input type="checkbox" name="light" value="low" /> Low light
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="light" value="medium" /> Medium light
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="light" value="bright" /> Bright/indirect
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="light" value="full-sun" /> Full sun
+          </label>
+        </div>
+
+        <div class="sidebar-section">
+          <h3>Care Level</h3>
+          <label class="filter-option">
+            <input type="checkbox" name="care" value="easy" /> Easy
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="care" value="moderate" /> Moderate
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="care" value="expert" /> Expert
+          </label>
+        </div>
+
+        <button class="btn btn-outline btn-block" id="clearFilters">Clear Filters</button>
+      </aside>
+
+      <!-- PRODUCT AREA -->
+      <div class="shop-main">
+        <div class="shop-toolbar">
+          <p class="results-count" id="resultsCount">Showing all plants</p>
+          <div class="sort-wrapper">
+            <label for="sortSelect">Sort:</label>
+            <select id="sortSelect">
+              <option value="default">Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="name-asc">Name: A–Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="shopGrid">
+          <!-- Injected by JS -->
+        </div>
+
+        <div class="empty-state" id="emptyState" style="display:none;">
+          <p>🌵 No plants match your filters.</p>
+          <button class="btn btn-outline" id="clearFilters2">Clear Filters</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">🌿 Brooklyn Roots</a>
+        <p>124 5th Ave, Park Slope<br />Brooklyn, NY 11217</p>
+        <p>hello@brooklynroots.com<br />(718) 555-0192</p>
+      </div>
+      <div class="footer-links">
+        <h4>Shop</h4>
+        <a href="shop.html?category=indoor">Indoor Plants</a>
+        <a href="shop.html?category=outdoor">Outdoor Plants</a>
+        <a href="shop.html?category=succulents">Succulents</a>
+        <a href="shop.html?category=herbs">Herbs</a>
+      </div>
+      <div class="footer-links">
+        <h4>Help</h4>
+        <a href="#">Care Guides</a>
+        <a href="#">Delivery Info</a>
+        <a href="#">Returns</a>
+        <a href="#">FAQ</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Brooklyn Roots Plant Co. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="products.js"></script>
+  <script src="store.js"></script>
+  <script src="cart.js"></script>
+  <script src="shop.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brooklyn Roots Plant Co.</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-leaf">🌿</span> Brooklyn Roots
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="cart.html" class="cart-icon" id="cartLink">
+          <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Brooklyn's favorite plant shop</p>
+      <h1>Bring the Green<br />Into Your Home</h1>
+      <p class="hero-sub">Hand-picked, locally sourced plants for Brooklyn apartments, rooftops, and brownstone gardens.</p>
+      <div class="hero-ctas">
+        <a href="shop.html" class="btn btn-primary">Shop Now</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-plant-card hero-plant-card--1">
+        <div class="plant-emoji">🌵</div>
+        <p>Succulents</p>
+      </div>
+      <div class="hero-plant-card hero-plant-card--2">
+        <div class="plant-emoji">🪴</div>
+        <p>Tropicals</p>
+      </div>
+      <div class="hero-plant-card hero-plant-card--3">
+        <div class="plant-emoji">🌿</div>
+        <p>Indoor Plants</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="container trust-inner">
+      <div class="trust-item">
+        <span>🚚</span>
+        <div>
+          <strong>Free Delivery</strong>
+          <p>On orders over $50 in Brooklyn</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span>🌱</span>
+        <div>
+          <strong>Sustainably Sourced</strong>
+          <p>Local & eco-friendly nurseries</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span>💚</span>
+        <div>
+          <strong>Plant Guarantee</strong>
+          <p>30-day happiness promise</p>
+        </div>
+      </div>
+      <div class="trust-item">
+        <span>📍</span>
+        <div>
+          <strong>Brooklyn Born</strong>
+          <p>Est. 2019, Park Slope</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="featured-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Customer Favorites</h2>
+        <a href="shop.html" class="see-all">View all plants →</a>
+      </div>
+      <div class="product-grid" id="featuredGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories-section">
+    <div class="container">
+      <h2 class="center-heading">Shop by Category</h2>
+      <div class="category-grid">
+        <a href="shop.html?category=indoor" class="cat-card">
+          <div class="cat-emoji">🌿</div>
+          <h3>Indoor Plants</h3>
+          <p>Perfect for apartments &amp; studios</p>
+        </a>
+        <a href="shop.html?category=outdoor" class="cat-card">
+          <div class="cat-emoji">🌳</div>
+          <h3>Outdoor Plants</h3>
+          <p>For stoops, rooftops &amp; gardens</p>
+        </a>
+        <a href="shop.html?category=succulents" class="cat-card">
+          <div class="cat-emoji">🌵</div>
+          <h3>Succulents &amp; Cacti</h3>
+          <p>Low-maintenance beauties</p>
+        </a>
+        <a href="shop.html?category=herbs" class="cat-card">
+          <div class="cat-emoji">🌱</div>
+          <h3>Herbs &amp; Edibles</h3>
+          <p>Grow your own kitchen garden</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section" id="about">
+    <div class="container about-inner">
+      <div class="about-visual">
+        <div class="about-img-stack">
+          <div class="about-img-block about-img-block--large">🌿</div>
+          <div class="about-img-block about-img-block--small">🪴</div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="section-label">Our Story</p>
+        <h2>Rooted in Brooklyn Since 2019</h2>
+        <p>Brooklyn Roots started as a tiny stand at the Grand Army Plaza Greenmarket, selling herbs and succulents out of repurposed crates. Today, we're a full-scale plant shop at the heart of Park Slope — but our mission hasn't changed.</p>
+        <p>We source every plant from local and regional growers who share our values: no harmful pesticides, minimal plastic, and a genuine love of plants. Whether you're a seasoned plant parent or buying your first pothos, our team is here to help you grow.</p>
+        <a href="shop.html" class="btn btn-primary">Shop Our Collection</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section">
+    <div class="container">
+      <h2 class="center-heading">What Brooklyn Says</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"I've killed every plant I've ever owned — until Brooklyn Roots helped me find the right ones for my dark apartment. Six months later, everything is thriving!"</p>
+          <strong>— Maya R., Crown Heights</strong>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The free delivery to Williamsburg is so clutch. I ordered a huge monstera and they brought it right to my door. Beautifully packaged too."</p>
+          <strong>— Jonah T., Williamsburg</strong>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"My rooftop garden completely transformed after working with the Brooklyn Roots team. They know their stuff and genuinely care about plants."</p>
+          <strong>— Priya S., Bushwick</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter-section">
+    <div class="container newsletter-inner">
+      <div>
+        <h2>Get Growing Tips &amp; Deals</h2>
+        <p>Join 5,000+ plant lovers. Monthly care guides, early access to new arrivals, and exclusive Brooklyn discounts.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="your@email.com" required />
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">🌿 Brooklyn Roots</a>
+        <p>124 5th Ave, Park Slope<br />Brooklyn, NY 11217</p>
+        <p>hello@brooklynroots.com<br />(718) 555-0192</p>
+        <p class="hours">Mon–Sat: 9am–7pm · Sun: 10am–5pm</p>
+      </div>
+      <div class="footer-links">
+        <h4>Shop</h4>
+        <a href="shop.html?category=indoor">Indoor Plants</a>
+        <a href="shop.html?category=outdoor">Outdoor Plants</a>
+        <a href="shop.html?category=succulents">Succulents</a>
+        <a href="shop.html?category=herbs">Herbs</a>
+      </div>
+      <div class="footer-links">
+        <h4>Help</h4>
+        <a href="#">Care Guides</a>
+        <a href="#">Delivery Info</a>
+        <a href="#">Returns &amp; Guarantee</a>
+        <a href="#">FAQ</a>
+      </div>
+      <div class="footer-links">
+        <h4>Follow Us</h4>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Pinterest</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Brooklyn Roots Plant Co. All rights reserved. · <a href="admin.html" style="color:rgba(255,255,255,.3)">Admin</a></p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="products.js"></script>
+  <script src="store.js"></script>
+  <script src="cart.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
